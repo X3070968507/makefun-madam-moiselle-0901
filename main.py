@@ -2,11 +2,11 @@
 """How to Make Madam Moiselle Perfume — make.fun entry."""
 
 ENTRY = (
-    "DIY inspired-by (not original): 10ml alcohol+2ml oils—top 30% "
-    "orange/mandarin/bergamot/orange blossom, heart 40% Turkish "
-    "rose/jasmine/ylang ylang/mimosa, base 30% patchouli/white "
-    "musk/vanilla/vetiver/tonka/opoponax. Macerate 14d dark, shake "
-    "daily. Patch-test; avoid sun/eyes."
+    "Inspired-by DIY, not original: 18% top (orange, mandarin, "
+    "bergamot, orange blossom), 42% heart (Turkish rose, jasmine, "
+    "ylang ylang, mimosa), 40% base (patchouli, white musk, vanilla, "
+    "vetiver, tonka, opoponax) in alcohol; macerate 3 weeks dark, "
+    "patch-test first."
 )
 
 

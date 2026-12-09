@@ -4,9 +4,9 @@
 [![owner](https://img.shields.io/badge/owner-X3070968507-black)](https://github.com/X3070968507)
 [![repo](https://img.shields.io/badge/repo-makefun--madam--moiselle--0901-green)](https://github.com/X3070968507/makefun-madam-moiselle-0901)
 
-> DIY inspired-by (not original): 10ml alcohol+2ml oils—top 30% orange/mandarin/bergamot/orange blossom, heart 40% Turkish rose/jasmine/ylang ylang/mimosa, base 30% patchouli/white musk/vanilla/vetiver/tonka/opoponax. Macerate 14d dark, shake daily. Patch-test; avoid sun/eyes.
+> Inspired-by DIY, not original: 18% top (orange, mandarin, bergamot, orange blossom), 42% heart (Turkish rose, jasmine, ylang ylang, mimosa), 40% base (patchouli, white musk, vanilla, vetiver, tonka, opoponax) in alcohol; macerate 3 weeks dark, patch-test first.
 
-A DIY inspired-by perfume recipe with top, heart, and base notes, proportions, maceration, and safety guidance.
+An inspired-by DIY perfume recipe rebalanced toward its floral heart and warm base, with citrus top notes, three-week maceration, and patch-test safety guidance.
 
 ## Run
 
