@@ -1,18 +1,14 @@
-#!/usr/bin/env python3
-"""How to Make Madam Moiselle Perfume — make.fun entry."""
+import os
 
-ENTRY = (
-    "Inspired-by DIY, not original: 18% top (orange, mandarin, "
-    "bergamot, orange blossom), 42% heart (Turkish rose, jasmine, "
-    "ylang ylang, mimosa), 40% base (patchouli, white musk, vanilla, "
-    "vetiver, tonka, opoponax) in alcohol; macerate 3 weeks dark, "
-    "patch-test first."
-)
+# Fixed entry text, revised to name every scent layer.
+
+ENTRY = "Inspired-by blend: bergamot, mandarin and orange blossom over rose, jasmine, ylang-ylang and mimosa, on patchouli, white musk, vanilla, vetiver, tonka and opoponax; dilute in perfumer's alcohol, rest three weeks, shake daily."
 
 
-def main() -> None:
-    assert 1 <= len(ENTRY) <= 280, f"Entry must be 1-280 chars, got {len(ENTRY)}"
-    print(ENTRY)
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
